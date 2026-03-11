@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Alarm Clock</title>
+    <link rel="stylesheet" href="https://uicdn.toast.com/tui.time-picker/latest/tui-time-picker.css">
+    <link rel="stylesheet" href="style.css" type="text/css" media="all" />
+</head>
+<body>
+
+    <div class="alarm-box">
+        <div id="status"></div>
+        <div id="current-time">
+            <current_time>
+            </div>
+            <button id="set-alarm-btn" onclick="openEditor()">Set Alarm</button>
+        </div>
+
+        <div class="edit-box" id="editor" style="display:none;">
+            <div>
+                <strong>Add/Edit Alarm</strong>
+            </div>
+            <button onclick="showModal()">Pick Time</button>
+            <div id="chosen-time" style="margin: 10px 0;">
+                Time: not selected
+            </div>
+            <button onclick="saveAlarm()">Save</button>
+        </div>
+
+        <!-- Modal Time Picker -->
+        <div class="modal-overlay" id="modal-overlay">
+            <div class="modal">
+                <div id="timepicker"></div>
+                <button id="setTime">Set Time</button>
+            </div>
+        </div>
+
+        <script src="https://uicdn.toast.com/tui.time-picker/latest/tui-time-picker.js"></script>
+        <script src="script.js"></script>
+
+    </body>
+</html>
